@@ -1,0 +1,5 @@
+*.pem
+.env
+.env.*
+.aws/
+.DS_Store
